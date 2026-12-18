@@ -3,4 +3,4 @@
     android:accessibilityEventTypes="typeWindowStateChanged"
     android:accessibilityFlags="flagDefault"
     android:canPerformGestures="true"
-    android:description="Sends gestures for aim and trigger."/>
+    android:description="@string/acc_desc"/>
